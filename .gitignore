@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# Audio and Data
+*.wav
+*.mp3
+*.m4a
+*.flac
+Transcriptions/
+groundtruth/
+
+# Model Caches
+models/
+parakeet-tdt-0.6b-v3-fastapi-openai/models/
+
+# OS/IDEs
+.DS_Store
+.vscode/
+.idea/
