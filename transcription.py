@@ -15,7 +15,7 @@ from transcriptionClasses import Segment, TranscriptionResult
 
 DEFAULT_MODEL = "grikdotnet/parakeet-tdt-0.6b-fp16"
 DEFAULT_LANGUAGE = "de"
-DEFAULT_NUM_SPEAKERS = 3
+DEFAULT_NUM_SPEAKERS = None
 # 300 Sekunden (5 Min) ist ein guter Kompromiss zwischen RAM-Schonung und Diarization-Konstanz
 CHUNK_DURATION_S = 300 
 
